@@ -1,1 +1,1 @@
-<h1 center="align"> $ PndaBoi On Top $ </h1>
+<h1 align="center"> $ PndaBoi On Top $ </h1>
