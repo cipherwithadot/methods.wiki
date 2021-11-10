@@ -1,5 +1,4 @@
 <h1 align="center"> Welcome to the Venom wiki! </h1>
-
 <p align="center">
   <img src="https://img.shields.io/github/contributors/pndaboi/Venom.svg?style=for-the-badge"/>
   <img src="https://img.shields.io/github/forks/pndaboi/Venom.svg?style=for-the-badge"/>
@@ -33,7 +32,7 @@ Note
 <h3 align="center">
 Don't request to much on Discord's API because your account might get limited.
 </h3>
-
+<hr>
 <h2 align="center">
 License
 MIT © PndaBoi
